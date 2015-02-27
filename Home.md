@@ -1,1 +1,1 @@
-Welcome to the XrossBoard wiki!
+XrossBoard wiki へようこそ ！
